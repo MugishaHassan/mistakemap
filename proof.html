@@ -1,0 +1,73 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Proof: MistakeMap</title>
+<meta name="description" content="What real studies say about these mistakes, what we broke while testing, and the trial that could prove us wrong.">
+<meta name="theme-color" content="#1d4a3d"><link rel="icon" href="icon.svg" type="image/svg+xml"><link rel="manifest" href="manifest.webmanifest"><link rel="stylesheet" href="style.css"><link rel="stylesheet" href="class.css"></head>
+<body>
+<header class="board"><div class="wrap"><a class="brand" href="index.html">MistakeMap</a><nav aria-label="Pages"><a href="index.html">The idea</a><a href="class.html">Check a class</a><a href="quiz.html">Check a quiz</a><a href="proof.html" aria-current="page">Proof</a></nav></div></header>
+<main>
+<div class="board"><div class="wrap" id="top"><h1>What we know, and what we do not</h1>
+<p style="margin-top:1rem">No child or teacher has used MistakeMap yet. This page shows what other studies found, how we fooled our own quiz, where it still fails, and the trial that could prove us wrong.</p></div></div>
+
+<section><div class="wrap gap">
+<h2>Do children really think in these ways?</h2>
+<p>We checked each topic against a study of real learners. None of them used MistakeMap.</p>
+<h3>Adding fractions</h3>
+<p id="addtext"></p>
+<div id="addbar"></div>
+<p class="soft">Many of these children used a wrong rule only now and then. That is why MistakeMap wants four matching answers out of five before it names a mistake. <a href="https://files.eric.ed.gov/fulltext/ED257665.pdf">Tatsuoka, 1984, tables 3 and 4</a></p>
+<h3>Comparing fractions</h3>
+<p id="talktext"></p>
+<div id="dots"></div>
+<p class="soft">“Picks the smallest one” is not in that study. We added it for a child who misreads the question. <a href="https://doi.org/10.1007/s10763-022-10338-7">González-Forte and others, 2022</a></p>
+<h3>Comparing decimals</h3>
+<p>Researchers in Melbourne sorted <span id="tests"></span> real tests into groups. We gave our rules the same 24 questions. In the groups that match, pupils did what our rule says <b id="follow"></b> of the time.</p>
+<div class="mapwrap" role="region" aria-label="Rules compared with real pupils" tabindex="0"><table class="map" id="real"></table></div>
+<p id="cover"></p>
+<p class="soft">The researchers made the groups from these same answers. So this shows that our rules describe real groups of children. It does not show that MistakeMap would sort your class correctly. <a href="https://merga.net.au/wp-content/uploads/DOCS/common/Uploaded%20files/Annual%20Conference%20Proceedings/2003%20Annual%20Conference%20Proceedings/RP_SteinleStacey2003%20.pdf">Steinle and Stacey, 2003, tables 1 and 4</a></p>
+</div></section>
+
+<section class="pale"><div class="wrap gap">
+<h2>We tried to fool it, and we could</h2>
+<p>A child can get the right letters with a trick that has nothing to do with fractions. We played 30 such tricks against 100 quizzes. Our own earlier version failed badly, so we rebuilt the questions.</p>
+<div class="mapwrap" role="region" aria-label="Tricks" tabindex="0"><table class="plain left" id="tricks"></table></div>
+<p id="lucky"></p>
+</div></section>
+
+<section><div class="wrap gap">
+<h2>One careless slip should not become a wrong name</h2>
+<p>We invented learners who follow our rules and made some of their answers careless. This checks our arithmetic, not real children. One odd answer out of five can always be put right, and two make MistakeMap say “not sure”.</p>
+<div><p id="slipname" style="font-weight:600;margin-bottom:8px">How often does a learner slip?</p><div class="row" role="group" aria-labelledby="slipname" id="slips"></div></div>
+<div id="stacks" aria-live="polite"></div>
+<ul class="key"><li><i style="background:var(--board)"></i>Named correctly</li><li><i style="background:#b9c3d2"></i>“Not sure”</li><li><i style="background:var(--red)"></i>Given the wrong name</li></ul>
+<p id="ordinary"></p>
+<div class="row"><button id="again">Invent new learners</button><span id="ran" class="soft" role="status"></span></div>
+</div></section>
+
+<section class="pale"><div class="wrap gap">
+<h2>Where it still goes wrong</h2>
+<div class="facts" id="fails"></div>
+<h3 style="margin-top:2.2em">Mistakes it has never seen</h3>
+<p>We gave it learners with mistakes that are not on the map. The honest answer is “no clear pattern”.</p>
+<div class="mapwrap" role="region" aria-label="Unknown mistakes" tabindex="0"><table class="plain" id="unknown"></table></div>
+<p>Looking only at the top number, or only at the bottom one, gets a name that is close enough to teach from. The decimal rows are worse, because the child may be called right. So a group is a reason to talk to a child, not a verdict. Every group on the class page comes with a question to ask first.</p>
+</div></section>
+
+<section><div class="wrap gap">
+<h2>What only a classroom can show</h2>
+<p>The first trial needs one primary school and two Primary 6 classes, in the first term of 2027. The head teacher and the parents agree first. We keep learner numbers, never names.</p>
+<ol class="plan">
+<li><b>Is the name right?</b> Learners answer five questions. MistakeMap picks 20 of them and hides what it thinks. The teacher asks each one how they got an answer, and chooses what they heard. If at least 16 of 20 agree, go on. Below 12, stop and fix the rules. In between, go on to 40 and ask for 30. The class page can keep the groups hidden for all 20 talks. Try it on the <a href="class.html">class page</a>.</li>
+<li><b>Is it quick enough?</b> Time the teacher from the first tap to the groups. The aim is 20 seconds a learner, or 26 minutes for a class of 79.</li>
+<li><b>Does it help?</b> One class gets groups and activities for fractions, and its usual lessons for decimals. The other class gets the opposite, so both get something new. New questions follow the next day and a month later. We count the learners who moved from a mistake to the right way.</li>
+</ol>
+<h3>Could step one pass by luck?</h3>
+<p>We fixed the rule before asking anybody. This is how often it would let the groups through.</p>
+<div class="mapwrap" role="region" aria-label="Chance of passing" tabindex="0"><table class="plain" id="chance"></table></div>
+<p class="soft">The study in Spain matched 26 of 37 pupils who had a wrong idea, three months after their test. We talk to them on the same day, so we ask for more.</p>
+<p>If both classes improve equally in step three, the groups add nothing, and we would say so. Two classes can show whether a bigger trial is worth it. They cannot prove it for every school. In <a href="https://merga.net.au/wp-content/uploads/DOCS/common/Uploaded%20files/Annual%20Conference%20Proceedings/2000%20Annual%20Conference%20Proceedings/RP_Helme_Stacey_2000.pdf">a small Australian study</a>, telling teachers about the mistakes changed nothing in two classes. The two classes that used activities improved. That is why every group here comes with something to do.</p>
+</div></section>
+</main>
+<footer><div class="wrap"><span>The learners in the slip and trick tests are invented. The three studies are real.</span><span><a href="index.html">Back to the idea</a></span></div></footer>
+<script src="ways.js"></script><script src="quiz.js"></script><script src="draw.js"></script><script src="data/decimals.js"></script><script src="data/studies.js"></script><script src="data/results.js"></script><script src="sim.js"></script><script src="proof.js"></script>
+</body></html>

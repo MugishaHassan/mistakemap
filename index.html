@@ -1,0 +1,46 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>MistakeMap: same wrong answer, different mistakes</title>
+<meta name="description" content="Five questions that show a teacher how each child is thinking, not just who got it wrong.">
+<meta name="theme-color" content="#1d4a3d"><link rel="icon" href="icon.svg" type="image/svg+xml"><link rel="manifest" href="manifest.webmanifest"><link rel="stylesheet" href="style.css"></head>
+<body>
+<header class="board"><div class="wrap"><a class="brand" href="index.html">MistakeMap</a><nav aria-label="Pages"><a href="index.html" aria-current="page">The idea</a><a href="class.html">Check a class</a><a href="quiz.html">Check a quiz</a><a href="proof.html">Proof</a></nav></div></header>
+<main>
+<div class="board"><div class="wrap hero">
+<div><h1>Same wrong answer. Different mistakes.</h1>
+<p>Amina and Brian both get this sum wrong, and their answers match. Marking them wrong tells the teacher nothing more. One better question does.</p>
+<div class="row"><button class="main" id="more">Ask one more sum</button><a class="btn" href="class.html">Check a class</a></div></div>
+<div class="books" id="books" aria-live="polite"></div>
+</div></div>
+
+<section class="pale" id="play"><div class="wrap">
+<h2>Pick a mistake and keep it secret</h2>
+<p style="margin-top:.6em">Choose one of these ways of adding fractions. Answer the way that learner would, and MistakeMap will find you.</p>
+<div class="play"><ul class="ways" id="ways"></ul><div class="paper" id="desk" aria-live="polite"></div></div>
+</div></section>
+
+<section><div class="wrap gap">
+<h2>An ordinary quiz hides mistakes. This one gives them away.</h2>
+<p>Which fraction is the biggest? Each row is a way of thinking, and each column is a question. A coloured answer can only come from one way of thinking. A grey answer could come from several.</p>
+<div class="row" role="group" aria-label="Which quiz"><button id="q0" aria-pressed="true">An ordinary quiz</button><button id="q1" aria-pressed="false">A MistakeMap quiz</button></div>
+<div id="maps"></div>
+<p><a href="quiz.html">Test one of your own quizzes</a></p>
+</div></section>
+
+<section class="pale"><div class="wrap">
+<h2>Why a teacher needs more than a mark</h2>
+<div class="facts">
+<div><span class="big">79</span><p>pupils for every classroom in Uganda's government primary schools. No teacher can study every wrong answer in 79 books. <a href="https://www.education.go.ug/wp-content/uploads/2026/01/UGANDAS-EDUCATION-STATISTICAL-ABSTRACT_2025.pdf">Ministry of Education, 2025</a></p></div>
+<div><span class="big">46%</span><p>of eleven-year-olds in a national sample in England could not work out <span class="fr" role="img" aria-label="2 over 3"><i>2</i><i>3</i></span> + <span class="fr" role="img" aria-label="1 over 6"><i>1</i><i>6</i></span>. A common answer was <span class="fr" role="img" aria-label="3 over 9"><i>3</i><i>9</i></span>. <a href="https://www.nfer.ac.uk/assessment-hub/what-are-the-common-mistakes-when-adding-fractions/">NFER</a></p></div>
+<div><span class="big">1 in 5</span><p>children in an Australian study who correctly said <span class="fr" role="img" aria-label="4 over 5"><i>4</i><i>5</i></span> is more than <span class="fr" role="img" aria-label="4 over 7"><i>4</i><i>7</i></span> had a wrong reason. A tick would have hidden it. <a href="https://merga.net.au/wp-content/uploads/DOCS/common/Uploaded%20files/Annual%20Conference%20Proceedings/2007%20Annual%20Conference%20Proceedings/RP152007%20Clarke%20Roche%20Mitchell.pdf">Clarke, Roche and Mitchell</a></p></div>
+</div></div></section>
+
+<section><div class="wrap gap">
+<h2>From five answers to tomorrow's groups</h2>
+<p>Write five questions on the board. Learners answer on paper, as they always do. Tap what each one wrote into a single phone, and see who thinks alike, what to show them, what to ask, and what to do next.</p>
+<div class="row"><a class="btn main" href="class.html">Check a class</a><a class="btn" href="class.html#demo">See an invented class</a></div>
+</div></section>
+</main>
+<footer><div class="wrap"><span>Amina and Brian are invented. Their two mistakes are rare, 2 and 4 of every 100 wrong answers in the study we used, and the most common one makes 55. Answers stay on your device.</span><span><a href="proof.html">What has been tested, and what has not</a></span></div></footer>
+<script src="ways.js"></script><script src="quiz.js"></script><script src="teach.js"></script><script src="draw.js"></script><script src="data/results.js"></script><script src="home.js"></script>
+</body></html>
